@@ -9,12 +9,12 @@
 6. Add noise and appropriate pre-estimator image processing to get_images function
 7. Add per iteration diagnostics including:
     DH mask, 
-    I, I+, I-, 
+    [I, I+, I-,]
     Eest, 
-    csv, contrast, 
+    [csv, contrast,]
     DM(EFC), 
-    scale list --> probe strengths
-    peakflux / planet throughput
-    cstrat
-    cam params (incl. exptime)
+    scale list --> probe strengths,
+    peakflux / planet throughput,
+    cstrat,
+    cam params (incl. exptime),
     config (incl. cfg)
